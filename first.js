@@ -1,5 +1,5 @@
-const name = "Rohit";
-const age = 90;
+const name = "Akanksha";
+const age = 20;
 const balance = 300;
 
 console.log("Hello");
